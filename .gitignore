@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+client/dist/
+client/node_modules/
+client/.env
+server/.env
+.v2_bak/
