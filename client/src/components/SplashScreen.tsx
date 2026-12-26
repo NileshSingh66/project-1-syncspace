@@ -40,7 +40,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
             className="flex flex-col items-center gap-2"
           >
             <h1 className="text-3xl md:text-5xl font-serif tracking-[0.2em] text-white/90 uppercase">
-              Axlero Solutions
+              Nilesh Singh
             </h1>
             <div className="w-12 h-[1px] bg-white/30 mt-4" />
           </motion.div>
@@ -55,7 +55,7 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
             transition={{ duration: 1.5, ease: "easeInOut" }}
           >
             <h1 className="text-4xl md:text-7xl font-extrabold tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-indigo-500">
-              SYNCSPACE
+              Syncspace
             </h1>
           </motion.div>
         )}
